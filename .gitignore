@@ -1,0 +1,11 @@
+.DS_Store
+.vscode
+
+JUCE/
+juce_vst3_helper
+VASynth_artefacts/
+
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
